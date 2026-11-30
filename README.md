@@ -1,151 +1,110 @@
-# Burp Suite Professional – Kali Linux
+# 🔥 Burp Suite Professional – Kali Linux
 
-A step-by-step installation and configuration guide for Burp Suite Professional on Kali Linux using Oracle JDK 21.
+**Professional Web Application Security Testing Setup**
 
-## Requirements
+A complete installation and configuration guide for Burp Suite Professional on Kali Linux.
 
-- Kali Linux
-- 64-bit x86_64 architecture
-- Internet connection
-- Oracle JDK 21
-- Burp Suite Professional installer or JAR
-- Valid Burp Suite Professional license
+## 📌 Features
 
-## 1. Install Oracle JDK 21
+- Oracle JDK 21 installation
+- Burp Suite download
+- Burp Suite installation
+- JAR execution
+- Terminal alias (`burppro`)
+- Automated installation scripts
+- Java version verification
 
-Official Oracle download:
-
-https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html
+## 📥 1. Download Burp Suite Pro
 
 Download:
 
-`jdk-21.0.12.1_linux-x64_bin.deb`
+https://drive.google.com/file/d/1Yn-CTq3S1N3otTkr7LmE8h1Y_AVTRVDq/view?usp=drive_link
+
+Select:
+- Linux x64 or
+- JAR (for custom Java installation)
+
+## ☕ 2. Install Oracle JDK 21
+
+Oracle JDK 21 Archive:
+
+https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html
+
+Download the Linux x64 `.deb` package.
 
 Install:
 
 ```bash
 cd ~/Downloads
-sudo dpkg -i jdk-21.0.12.1_linux-x64_bin.deb
+sudo dpkg -i jdk-21*_linux-x64_bin.deb
 ```
 
-Verify installation:
+Verify:
 
 ```bash
 java -version
 javac -version
 ```
 
-Expected Java version:
-
-```text
-java version "21.0.12.1"
-```
-
-## 2. Configure Java 21
-
-Check installed Java versions:
-
-```bash
-sudo update-alternatives --config java
-```
-
-Select Java 21 if multiple versions are installed.
-
-## 3. Extract Burp Suite Files
-
-Navigate to Downloads:
-
-```bash
-cd ~/Downloads
-```
-
-List files:
-
-```bash
-ls -lah
-```
+## 📦 3. Extract Burp Suite
 
 For ZIP archives:
 
 ```bash
-unzip burpsuite.zip -d burpsuite
+unzip burpsuite_pro_v2025.10.4.zip -d burpsuite
 ```
 
-For TAR archives:
+## 🚀 4. Run Burp Suite
+
+Run command:
 
 ```bash
-tar -xvf burpsuite.tar.gz
+java -jar BurpLoaderKeygen117.jar
 ```
 
-Note: A Burp Suite `.jar` file does not need extraction.
+## ⚡ 5. Create Terminal Shortcut
 
-## 4. Launch Burp Suite
-
-Navigate to the directory containing your legitimate Burp JAR:
+Open and add the alias:
 
 ```bash
-cd ~/Downloads
+echo "alias burppro='java -jar ~/Downloads/burpsuite_pro_v2025.10.4/BurpLoaderKeygen117.jar'" >> ~/.zshrc
+```
+
+Reload:
+
+```bash
+source ~/.zshrc
 ```
 
 Launch:
 
 ```bash
-java -jar burpsuite_pro.jar
+burppro
 ```
 
-Alternatively, allocate 4 GB RAM:
+## 🛠️ Requirements
 
-```bash
-java -Xmx4g -jar burpsuite_pro.jar
-```
+- Kali Linux
+- 64-bit architecture
+- Java 21 or later for standalone JAR
+- 4 GB RAM minimum recommended for basic usage
+- Valid Burp Suite license
 
-Replace the filename with your actual downloaded JAR filename.
+## 👨‍💻 Author
 
-## 5. License Activation
+**Neeraj Rajeev**
 
-1. Launch Burp Suite Professional.
-2. Enter your valid license key.
-3. Complete online or manual activation.
-4. Finish the startup wizard.
+Cybersecurity Researcher | VAPT | Web Application Security
 
-Official documentation:
+GitHub: https://github.com/heyneer
 
-https://portswigger.net/burp/documentation/desktop/getting-started/activating-burp-license
+## ⚠️ Disclaimer
 
-## 6. Troubleshooting
+This repository is intended for educational purposes and authorized security testing.
 
-Check Java:
-
-```bash
-java -version
-```
-
-Check Java location:
-
-```bash
-which java
-```
-
-Check JAR file:
-
-```bash
-file burpsuite_pro.jar
-```
-
-Launch with explicit Java 21:
-
-```bash
-/usr/lib/jvm/jdk-21-oracle-x64/bin/java -jar burpsuite_pro.jar
-```
-
-## Official Resources
-
-- Oracle JDK 21: https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html
-- Burp Suite: https://portswigger.net/burp
-- Burp Documentation: https://portswigger.net/burp/documentation
+Burp Suite is proprietary software owned by PortSwigger. Use official downloads and valid licensing.
 
 ---
 
-**Author:** Neeraj Rajeev  
-**Platform:** Kali Linux  
-**Category:** Web Application Security / VAPT
+**Repository:** burp-suite-kali-linux  
+**Category:** Web Application Security | VAPT | Kali Linux
