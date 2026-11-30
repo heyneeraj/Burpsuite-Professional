@@ -96,7 +96,7 @@ burppro
 
 Cybersecurity Researcher | VAPT | Web Application Security
 
-GitHub: https://github.com/heyneerj
+GitHub: https://github.com/heyneeraj
 
 ## ⚠️ Disclaimer
 
