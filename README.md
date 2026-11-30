@@ -67,7 +67,7 @@ java -jar BurpLoaderKeygen117.jar
 Open and add the alias:
 
 ```bash
-echo "alias burppro='java -jar ~/Downloads/burpsuite_pro_v2025.10.4/BurpLoaderKeygen117.jar'" >> ~/.zshrc
+echo "alias burpsuitepro='java -jar ~/Downloads/burpsuite_pro_v2025.10.4/BurpLoaderKeygen117.jar'" >> ~/.zshrc
 ```
 
 Reload:
@@ -79,7 +79,7 @@ source ~/.zshrc
 Launch:
 
 ```bash
-burppro
+burpsuitepro
 ```
 
 ## 🛠️ Requirements
